@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RDAC - LED Business Promotions</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f4f8ff;
+color:#222;
+}
+
+/* NAVBAR */
+
+nav{
+background:#0d47a1;
+color:white;
+display:flex;
+justify-content:space-between;
+padding:15px 40px;
+align-items:center;
+}
+
+nav h1{
+font-size:22px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:500;
+}
+
+/* HERO */
+
+.hero{
+height:85vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(rgba(13,71,161,0.8),rgba(21,101,192,0.9)),
+url('https://images.unsplash.com/photo-1519389950473-47ba0277781c');
+background-size:cover;
+background-position:center;
+color:white;
+padding:20px;
+}
+
+.hero h2{
+font-size:42px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:18px;
+max-width:600px;
+margin-bottom:30px;
+}
+
+.btn{
+background:white;
+color:#0d47a1;
+padding:12px 25px;
+border-radius:6px;
+text-decoration:none;
+font-weight:600;
+}
+
+/* SECTION */
+
+section{
+padding:60px 40px;
+text-align:center;
+}
+
+.section-title{
+font-size:30px;
+color:#0d47a1;
+margin-bottom:20px;
+}
+
+.cards{
+display:flex;
+gap:30px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+max-width:300px;
+}
+
+.card h3{
+color:#1565c0;
+margin-bottom:10px;
+}
+
+/* CONTACT */
+
+.contact{
+background:#1565c0;
+color:white;
+}
+
+footer{
+background:#0d47a1;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+.hero h2{
+font-size:30px;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+<h1>RDAC</h1>
+<div>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<!-- HERO SECTION -->
+
+<div class="hero">
+<h2>Promote Your Business on Big LED Screens</h2>
+<p>
+We help businesses grow by promoting advertisements through a large LED display located at the center near Ranga Theatre in Kodad, Suryapet.
+</p>
+<a href="#contact" class="btn">Promote Your Business</a>
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+<h2 class="section-title">About RDAC</h2>
+<p>
+RDAC is a marketing service managed by Hemanth. We provide high-visibility LED screen advertising in prime locations to help businesses reach more customers and increase brand awareness.
+</p>
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+<h2 class="section-title">Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>LED Advertising</h3>
+<p>Promote your brand through large LED display at a high traffic location.</p>
+</div>
+
+<div class="card">
+<h3>Local Business Promotion</h3>
+<p>Increase visibility for local businesses using impactful digital ads.</p>
+</div>
+
+<div class="card">
+<h3>Affordable Packages</h3>
+<p>Flexible advertising packages suitable for small and large businesses.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact">
+<h2 class="section-title" style="color:white;">Contact Us</h2>
+<p><strong>Business Name:</strong> RDAC</p>
+<p><strong>Managed By:</strong> Hemanth</p>
+<p><strong>Location:</strong> Ranga Theatre Centre, Kodad, Suryapet</p>
+<p><strong>Phone:</strong> +91 98765 43210</p>
+</section>
+
+<footer>
+<p>© 2026 RDAC. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
