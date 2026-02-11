@@ -4,9 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>RDAC - LED Business Promotions</title>
+<title>RDAC - LED Promotions</title>
 
-<!-- Google Font -->
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 
 <style>
@@ -19,23 +18,29 @@ font-family:'Poppins',sans-serif;
 }
 
 body{
-background:#f4f8ff;
+background:#f0f6ff;
 color:#222;
 }
 
 /* NAVBAR */
 
 nav{
-background:#0d47a1;
-color:white;
+background:linear-gradient(90deg,#0d47a1,#1565c0);
 display:flex;
 justify-content:space-between;
-padding:15px 40px;
 align-items:center;
+padding:15px 40px;
+color:white;
 }
 
-nav h1{
-font-size:22px;
+.logo-area{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo-area img{
+height:45px;
 }
 
 nav a{
@@ -48,27 +53,28 @@ font-weight:500;
 /* HERO */
 
 .hero{
-height:85vh;
+min-height:85vh;
 display:flex;
-flex-direction:column;
 justify-content:center;
 align-items:center;
 text-align:center;
-background:linear-gradient(rgba(13,71,161,0.8),rgba(21,101,192,0.9)),
-url('https://images.unsplash.com/photo-1519389950473-47ba0277781c');
-background-size:cover;
-background-position:center;
+background:linear-gradient(rgba(13,71,161,0.9),rgba(21,101,192,0.9));
 color:white;
-padding:20px;
+padding:40px 20px;
+flex-direction:column;
 }
 
-.hero h2{
-font-size:42px;
+.hero img{
+width:120px;
 margin-bottom:20px;
 }
 
+.hero h1{
+font-size:42px;
+margin-bottom:15px;
+}
+
 .hero p{
-font-size:18px;
 max-width:600px;
 margin-bottom:30px;
 }
@@ -90,23 +96,23 @@ text-align:center;
 }
 
 .section-title{
-font-size:30px;
 color:#0d47a1;
+font-size:30px;
 margin-bottom:20px;
 }
 
 .cards{
 display:flex;
-gap:30px;
-justify-content:center;
+gap:25px;
 flex-wrap:wrap;
+justify-content:center;
 }
 
 .card{
 background:white;
 padding:25px;
-border-radius:10px;
-box-shadow:0 5px 15px rgba(0,0,0,0.08);
+border-radius:12px;
+box-shadow:0 5px 20px rgba(0,0,0,0.08);
 max-width:300px;
 }
 
@@ -114,8 +120,6 @@ max-width:300px;
 color:#1565c0;
 margin-bottom:10px;
 }
-
-/* CONTACT */
 
 .contact{
 background:#1565c0;
@@ -132,8 +136,8 @@ padding:15px;
 /* MOBILE */
 
 @media(max-width:768px){
-.hero h2{
-font-size:30px;
+.hero h1{
+font-size:28px;
 }
 }
 
@@ -145,23 +149,36 @@ font-size:30px;
 <!-- NAVBAR -->
 
 <nav>
-<h1>RDAC</h1>
+
+<div class="logo-area">
+<img src="logo.png" alt="RDAC Logo">
+<h2>RDAC</h2>
+</div>
+
 <div>
 <a href="#">Home</a>
 <a href="#about">About</a>
 <a href="#services">Services</a>
 <a href="#contact">Contact</a>
 </div>
+
 </nav>
 
-<!-- HERO SECTION -->
+<!-- HERO -->
 
 <div class="hero">
-<h2>Promote Your Business on Big LED Screens</h2>
+
+<img src="logo.png" alt="RDAC Logo">
+
+<h1>Promote Your Business on Big LED Screens</h1>
+
 <p>
-We help businesses grow by promoting advertisements through a large LED display located at the center near Ranga Theatre in Kodad, Suryapet.
+High-visibility LED advertising at Ranga Theatre Centre, Kodad, Suryapet.
+Boost your business visibility and attract more customers.
 </p>
-<a href="#contact" class="btn">Promote Your Business</a>
+
+<a href="#contact" class="btn">Contact Now</a>
+
 </div>
 
 <!-- ABOUT -->
@@ -169,30 +186,31 @@ We help businesses grow by promoting advertisements through a large LED display 
 <section id="about">
 <h2 class="section-title">About RDAC</h2>
 <p>
-RDAC is a marketing service managed by Hemanth. We provide high-visibility LED screen advertising in prime locations to help businesses reach more customers and increase brand awareness.
+RDAC helps businesses grow through large LED advertising displays located in prime high-traffic areas. Managed by Hemanth, we focus on impactful digital promotion solutions.
 </p>
 </section>
 
 <!-- SERVICES -->
 
 <section id="services">
+
 <h2 class="section-title">Our Services</h2>
 
 <div class="cards">
 
 <div class="card">
-<h3>LED Advertising</h3>
-<p>Promote your brand through large LED display at a high traffic location.</p>
+<h3>LED Screen Advertising</h3>
+<p>Promote your brand on a large LED display near Ranga Theatre.</p>
 </div>
 
 <div class="card">
-<h3>Local Business Promotion</h3>
-<p>Increase visibility for local businesses using impactful digital ads.</p>
+<h3>Local Business Growth</h3>
+<p>Reach thousands of people daily with impactful visuals.</p>
 </div>
 
 <div class="card">
 <h3>Affordable Packages</h3>
-<p>Flexible advertising packages suitable for small and large businesses.</p>
+<p>Flexible pricing suitable for all business sizes.</p>
 </div>
 
 </div>
@@ -202,15 +220,18 @@ RDAC is a marketing service managed by Hemanth. We provide high-visibility LED s
 <!-- CONTACT -->
 
 <section id="contact" class="contact">
-<h2 class="section-title" style="color:white;">Contact Us</h2>
-<p><strong>Business Name:</strong> RDAC</p>
-<p><strong>Managed By:</strong> Hemanth</p>
-<p><strong>Location:</strong> Ranga Theatre Centre, Kodad, Suryapet</p>
-<p><strong>Phone:</strong> +91 98765 43210</p>
+
+<h2 class="section-title" style="color:white;">Contact</h2>
+
+<p>Business Name: RDAC</p>
+<p>Managed By: Hemanth</p>
+<p>Location: Ranga Theatre Centre, Kodad, Suryapet</p>
+<p>Phone: +91 98765 43210</p>
+
 </section>
 
 <footer>
-<p>© 2026 RDAC. All Rights Reserved.</p>
+© 2026 RDAC. All Rights Reserved.
 </footer>
 
 </body>
